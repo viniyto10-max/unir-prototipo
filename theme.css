@@ -1,0 +1,90 @@
+/* UNIR · modo escuro — gerado por theme.py */
+:root[data-theme="dark"]{color-scheme:dark}
+[data-theme="dark"] body{background:#0C171D}
+[data-theme="dark"] a{color:#7CC2E8}
+[data-theme="dark"] a:hover{color:#A9D5EE}
+[data-theme="dark"] [style*="background: #F1F5F8"]{background:#0C171D !important}
+[data-theme="dark"] [style*="background: #FFFFFF"]{background:#13232B !important}
+[data-theme="dark"] [style*="background: #F7F9FB"]{background:#182D38 !important}
+[data-theme="dark"] [style*="background: #EEF2F5"]{background:#1C323E !important}
+[data-theme="dark"] [style*="background: #E3E8EC"]{background:#24404E !important}
+[data-theme="dark"] [style*="background: #DCE5EC"]{background:#2A4452 !important}
+[data-theme="dark"] [style*="background: #C9D6DE"]{background:#2E4856 !important}
+[data-theme="dark"] [style*="background: #8A99A3"]{background:#5E7480 !important}
+[data-theme="dark"] [style*="background: #E6F3FB"]{background:#12354A !important}
+[data-theme="dark"] [style*="background: #EEF7FC"]{background:#15344A !important}
+[data-theme="dark"] [style*="background: #F2F9FD"]{background:#14323F !important}
+[data-theme="dark"] [style*="background: #F5FAFD"]{background:#15303C !important}
+[data-theme="dark"] [style*="background: #DFF5EA"]{background:#123B2C !important}
+[data-theme="dark"] [style*="background: #FFF1D6"]{background:#3B2F12 !important}
+[data-theme="dark"] [style*="background: #FFF3D6"]{background:#3B2F12 !important}
+[data-theme="dark"] [style*="background: #FDE2E2"]{background:#3E1D20 !important}
+[data-theme="dark"] [style*="background: #FDEBE3"]{background:#3E2418 !important}
+[data-theme="dark"] [style*="background: #EFE7FB"]{background:#2B2448 !important}
+[data-theme="dark"] :is(a,span,label,button)[style*="background: #0F3849"]{background:#1C7AAE !important}
+[data-theme="dark"] [style^="color: #0F3849"],[data-theme="dark"] [style*="; color: #0F3849"]{color:#E6EEF2 !important}
+[data-theme="dark"] [style^="color: #26343D"],[data-theme="dark"] [style*="; color: #26343D"]{color:#D3DEE4 !important}
+[data-theme="dark"] [style^="color: #4A5A63"],[data-theme="dark"] [style*="; color: #4A5A63"]{color:#A8B9C3 !important}
+[data-theme="dark"] [style^="color: #5B6B76"],[data-theme="dark"] [style*="; color: #5B6B76"]{color:#94A7B2 !important}
+[data-theme="dark"] [style^="color: #8A99A3"],[data-theme="dark"] [style*="; color: #8A99A3"]{color:#71889A !important}
+[data-theme="dark"] [style^="color: #1A6E99"],[data-theme="dark"] [style*="; color: #1A6E99"]{color:#7CC2E8 !important}
+[data-theme="dark"] [style^="color: #17734A"],[data-theme="dark"] [style*="; color: #17734A"]{color:#6FD3A4 !important}
+[data-theme="dark"] [style^="color: #5B3FA8"],[data-theme="dark"] [style*="; color: #5B3FA8"]{color:#BCA8F2 !important}
+[data-theme="dark"] [style^="color: #6B4700"],[data-theme="dark"] [style*="; color: #6B4700"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #8A5A00"],[data-theme="dark"] [style*="; color: #8A5A00"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #8A5A0B"],[data-theme="dark"] [style*="; color: #8A5A0B"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #7A1D1D"],[data-theme="dark"] [style*="; color: #7A1D1D"]{color:#F3A6A6 !important}
+[data-theme="dark"] [style^="color: #B42323"],[data-theme="dark"] [style*="; color: #B42323"]{color:#F19A9A !important}
+[data-theme="dark"] [style^="color: #B43C0C"],[data-theme="dark"] [style*="; color: #B43C0C"]{color:#F2A27A !important}
+[data-theme="dark"] [style*="border: 1px dashed #7CC2E8"]{border-color:#2C6A8A !important}
+[data-theme="dark"] [style*="border: 1px solid #0F3849"]{border-color:#7CC2E8 !important}
+[data-theme="dark"] [style*="border: 1px solid #7CC2E8"]{border-color:#2C6A8A !important}
+[data-theme="dark"] [style*="border: 1px solid #7DCFA6"]{border-color:#2A7A56 !important}
+[data-theme="dark"] [style*="border: 1px solid #A9D5EE"]{border-color:#2C5F7A !important}
+[data-theme="dark"] [style*="border: 1px solid #B9A2E8"]{border-color:#5B4A99 !important}
+[data-theme="dark"] [style*="border: 1px solid #C9D6DE"]{border-color:#3A5664 !important}
+[data-theme="dark"] [style*="border: 1px solid #DCE5EC"]{border-color:#27404D !important}
+[data-theme="dark"] [style*="border: 1px solid #E8C27A"]{border-color:#7A6224 !important}
+[data-theme="dark"] [style*="border: 1px solid #F0A3A3"]{border-color:#7A3539 !important}
+[data-theme="dark"] [style*="border: 1px solid #F5C76B"]{border-color:#7A6224 !important}
+[data-theme="dark"] [style*="border: 2px solid #C9D6DE"]{border-color:#3A5664 !important}
+[data-theme="dark"] [style*="border: 6px solid #E6F3FB"]{border-color:#1F4A62 !important}
+[data-theme="dark"] [style*="border-bottom: 1px solid #DCE5EC"]{border-bottom-color:#27404D !important}
+[data-theme="dark"] [style*="border-bottom: 1px solid #EEF2F5"]{border-bottom-color:#1F3541 !important}
+[data-theme="dark"] [style*="border-top: 1px solid #DCE5EC"]{border-top-color:#27404D !important}
+[data-theme="dark"] [style*="border-top: 1px solid #EEF2F5"]{border-top-color:#1F3541 !important}
+[data-theme="dark"] [style*="border-color: #0F3849"]{border-color:#7CC2E8 !important}
+[data-theme="dark"] [style*="border-color: #7CC2E8"]{border-color:#2C6A8A !important}
+[data-theme="dark"] [style*="border-color: #7DCFA6"]{border-color:#2A7A56 !important}
+[data-theme="dark"] [style*="border-color: #A9D5EE"]{border-color:#2C5F7A !important}
+[data-theme="dark"] [style*="border-color: #B9A2E8"]{border-color:#5B4A99 !important}
+[data-theme="dark"] [style*="border-color: #C9D6DE"]{border-color:#3A5664 !important}
+[data-theme="dark"] [style*="border-color: #DCE5EC"]{border-color:#27404D !important}
+[data-theme="dark"] [style*="border-color: #EEF2F5"]{border-color:#1F3541 !important}
+[data-theme="dark"] [style*="border-color: #E6F3FB"]{border-color:#1F4A62 !important}
+[data-theme="dark"] [style*="border-color: #E8C27A"]{border-color:#7A6224 !important}
+[data-theme="dark"] [style*="border-color: #F0A3A3"]{border-color:#7A3539 !important}
+[data-theme="dark"] [style*="border-color: #F5C76B"]{border-color:#7A6224 !important}
+[data-theme="dark"] [style*="border-color: #B42323"]{border-color:#E06A6A !important}
+[data-theme="dark"] [stroke="#1A6E99"]{stroke:#7CC2E8}
+[data-theme="dark"] [stroke="#5B6B76"]{stroke:#94A7B2}
+[data-theme="dark"] [stroke="#17734A"]{stroke:#6FD3A4}
+[data-theme="dark"] [stroke="#8A5A00"]{stroke:#F2C46B}
+[data-theme="dark"] [stroke="#8A5A0B"]{stroke:#F2C46B}
+[data-theme="dark"] [stroke="#B42323"]{stroke:#F19A9A}
+[data-theme="dark"] [style*="accent-color: #0F3849"]{accent-color:#7CC2E8 !important}
+[data-theme="dark"] [style*="inset 0 0 0 2px #0F3849"]{box-shadow:inset 0 0 0 2px #7CC2E8 !important}
+[data-theme="dark"] [style*="repeating-linear-gradient(45deg, #EEF2F5"]{background:repeating-linear-gradient(45deg,#1C323E,#1C323E 10px,#22404E 10px,#22404E 20px) !important}
+[data-theme="dark"] [role="switch"] > span{background:#FFFFFF !important}
+[data-theme="dark"] ::placeholder{color:#71889A}
+[data-theme="dark"] :is(input,select,textarea):not([type="checkbox"]):not([type="radio"]){background-color:#13232B !important;color:#E6EEF2 !important;border-color:#3A5664 !important}
+[data-theme="dark"] input[readonly]{background-color:#1C323E !important;color:#A8B9C3 !important}
+[data-theme="dark"] body.unir-app{background:#070E12 !important}
+
+/* seletor de tema (web: barra do topo · app: Perfil) */
+:root .unir-tema [aria-pressed="true"]{background:#FFFFFF !important;color:#0F3849 !important}
+:root .unir-tema [aria-pressed="false"]{background:transparent !important;color:#FFFFFF !important}
+:root .unir-tema-app [aria-pressed="true"]{background:#0F3849 !important;color:#FFFFFF !important;border-color:#0F3849 !important}
+:root .unir-tema-app [aria-pressed="false"]{background:#FFFFFF !important;color:#0F3849 !important;border-color:#C9D6DE !important}
+:root[data-theme="dark"] .unir-tema-app [aria-pressed="true"]{background:#1C7AAE !important;border-color:#1C7AAE !important;color:#FFFFFF !important}
+:root[data-theme="dark"] .unir-tema-app [aria-pressed="false"]{background:#13232B !important;border-color:#3A5664 !important;color:#E6EEF2 !important}
