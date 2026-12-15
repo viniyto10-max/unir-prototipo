@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIR app · Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1A6E99}a:hover{color:#0F3849}
+input:focus{outline:2px solid #1A97D4;outline-offset:1px}
+</style>
+<style>
+body{background:#C9D6DE}
+body>div:first-of-type{margin:24px auto;border-radius:28px;box-shadow:0 12px 40px rgba(15,56,73,.25)}
+@media (max-width:440px){body{background:#F1F5F8}body>div:first-of-type{margin:0;border-radius:0;box-shadow:none;width:100% !important;height:100dvh !important}}
+</style>
+</head>
+<body>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; font-family: Montserrat, Arial, sans-serif; background: #0F3849; display: flex; flex-direction: column">
+  <div style="flex: 0 0 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #FFFFFF; padding: 24px">
+    <svg width="64" height="70" viewBox="0 0 88 96" aria-hidden="true">
+      <circle cx="22" cy="14" r="12" fill="#FFFFFF"></circle>
+      <circle cx="66" cy="14" r="12" fill="#1A97D4"></circle>
+      <path d="M22 38 V60 A22 22 0 0 0 44 82" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"></path>
+      <path d="M66 38 V60 A22 22 0 0 1 44 82" fill="none" stroke="#1A97D4" stroke-width="18" stroke-linecap="round"></path>
+    </svg>
+    <span style="font-size: 36px; font-weight: 800; letter-spacing: 2px">UNIR</span>
+    <span style="font-size: 14px; font-weight: 500; color: #8FD0F0; text-align: center">Tudo o que seu RH precisa em um só lugar.</span>
+  </div>
+  <div style="flex: 1; background: #FFFFFF; border-radius: 24px 24px 0 0; padding: 32px 24px; display: flex; flex-direction: column; gap: 18px">
+    <h1 style="margin: 0; font-size: 24px; font-weight: 700; color: #0F3849">Entrar</h1>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="cpf" style="font-size: 13px; font-weight: 600; color: #0F3849">CPF ou e-mail</label>
+      <input id="cpf" type="text" inputmode="email" placeholder="000.000.000-00" style="height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #C9D6DE; border-radius: 10px; font-family: inherit; font-size: 16px">
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="senha" style="font-size: 13px; font-weight: 600; color: #0F3849">Senha</label>
+      <input id="senha" type="password" placeholder="Sua senha" style="height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #C9D6DE; border-radius: 10px; font-family: inherit; font-size: 16px">
+    </div>
+    <a href="/App-Inicio.html" style="display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 10px; background: #0F3849; color: #FFFFFF; font-size: 16px; font-weight: 700; text-decoration: none">Entrar</a>
+    <a href="/App-PrimeiroAcesso.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; font-size: 14px; font-weight: 600">Primeiro acesso ou esqueci a senha</a>
+    <div style="flex: 1"></div>
+    <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #5B6B76; text-align: center">Ao entrar, você concorda com o aviso de privacidade da empresa (LGPD).</p>
+  </div>
+</div>
+</body>
+</html>
