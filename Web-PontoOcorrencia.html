@@ -16,6 +16,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1A97D4;outline-offset
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/mobile.css">
 <script src="/mobile.js" defer></script>
+<script src="/ocorrencia.js" defer></script>
 </head>
 <body>
 <div class="u-root" style="position: relative; min-height: 100vh; display: flex; font-family: Montserrat, Arial, sans-serif; background: #F1F5F8; color: #0F3849">
@@ -119,7 +120,20 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1A97D4;outline-offset
   <input id="o-h2" type="text" value="" placeholder="--:--" style="height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid #C9D6DE; border-radius: 8px; font-family: inherit; font-size: 15px; color: #26343D; background: #FFFFFF; width: 100%">
 </div>
           </div>
-          <span style="font-size: 13px; color: #5B6B76">Período de 2 dias (17/12/2026 a 18/12/2026) · dia inteiro</span>
+          <span id="o-help" style="font-size: 13px; color: #5B6B76">Período de 2 dias (17/12/2026 a 18/12/2026) · dia inteiro</span>
+        <div id="o-trat-box" style="display: none; flex-direction: column; gap: 8px">
+          <span style="font-size: 13px; font-weight: 600; color: #0F3849">Como tratar a ausência*</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <label data-opt="banco" style="flex: 1 1 220px; display: flex; gap: 10px; align-items: flex-start; padding: 14px; border-radius: 10px; border: 1px solid #1A97D4; background: #E6F3FB; cursor: pointer">
+  <input type="radio" name="o-trat" value="banco" checked style="margin-top: 3px; width: 18px; height: 18px; accent-color: #0F3849">
+  <span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 14px">Descontar do banco de horas</strong><span style="font-size: 13px; line-height: 1.45; color: #4A5A63">As horas da ausência saem do saldo do banco de horas.</span></span>
+</label>
+            <label data-opt="folha" style="flex: 1 1 220px; display: flex; gap: 10px; align-items: flex-start; padding: 14px; border-radius: 10px; border: 1px solid #C9D6DE; background: #FFFFFF; cursor: pointer">
+  <input type="radio" name="o-trat" value="folha" style="margin-top: 3px; width: 18px; height: 18px; accent-color: #0F3849">
+  <span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 14px">Descontar na folha de pagamento</strong><span style="font-size: 13px; line-height: 1.45; color: #4A5A63">O dia entra como falta na exportação para a folha e o banco não muda.</span></span>
+</label>
+          </div>
+        </div>
         </section>
         <section style="background: #FFFFFF; border: 1px solid #DCE5EC; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
           <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h2 style="margin: 0; font-size: 18px; font-weight: 700">Comprovação e justificativa</h2></div>
@@ -137,29 +151,34 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1A97D4;outline-offset
         <aside style="flex: 1 1 300px; max-width: 400px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
         <section style="background: #FFFFFF; border: 1px solid #DCE5EC; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px; padding: 20px; gap: 12px">
           <div style="display: flex; align-items: center; gap: 12px">
-            <span style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #0F3849; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">BA</span>
-            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 15px">Beatriz Barros Lima Alves</strong><span style="font-size: 13px; color: #5B6B76">Analista financeiro · Matrícula 000123</span></div>
+            <span id="c-ini" style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #0F3849; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">BA</span>
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong id="c-nome" style="font-size: 15px">Beatriz Barros Lima Alves</strong><span id="c-cargo" style="font-size: 13px; color: #5B6B76">Analista financeiro · Matrícula 000123</span></div>
           </div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Jornada</span><span style="font-size: 14px; font-weight: 600; text-align: right">Administrativo 5×2 · 44h</span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Saldo atual do banco</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span style="color: #17734A">+02:15</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Jornada</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="c-jor">Administrativo 5×2 · 44h</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Saldo atual do banco</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="c-saldo" style="color: #17734A">+02:15</span></span></div>
         </section>
         <section style="background: #FFFFFF; border: 1px solid #DCE5EC; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px; padding: 20px; gap: 4px">
           <span style="font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #5B6B76">RESUMO DO LANÇAMENTO</span>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Categoria</span><span style="font-size: 14px; font-weight: 600; text-align: right">Atestados e afastamentos</span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Ocorrência</span><span style="font-size: 14px; font-weight: 600; text-align: right">Atestado médico</span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Período</span><span style="font-size: 14px; font-weight: 600; text-align: right">17/12 a 18/12/2026</span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Horário</span><span style="font-size: 14px; font-weight: 600; text-align: right">Dia inteiro</span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Documento</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span style="display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 12px; background: #FDEBE3; border: 1px solid #E8875B; color: #B43C0C; font-size: 12px; font-weight: 600; white-space: nowrap">Pendente</span></span></div>
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Tratamento</span><span style="font-size: 14px; font-weight: 600; text-align: right">Abonar horas</span></div>
-          <div style="margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: #DFF5EA; border: 1px solid #7DCFA6; display: flex; flex-direction: column; gap: 4px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Categoria</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-cat">Atestados e afastamentos</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Ocorrência</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-oc">Atestado médico</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Período</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-per">17/12 a 18/12/2026</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Horário</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-hor">Dia inteiro</span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Documento</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-doc"><span data-doc="pend"><span style="display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 12px; background: #FDEBE3; border: 1px solid #E8875B; color: #B43C0C; font-size: 12px; font-weight: 600; white-space: nowrap">Pendente</span></span><span data-doc="na" style="display: none"><span style="display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 12px; background: #E6F3FB; border: 1px solid #7CC2E8; color: #1A6E99; font-size: 12px; font-weight: 600; white-space: nowrap">Não se aplica</span></span><span data-doc="opt" style="display: none"><span style="display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 12px; background: #E6F3FB; border: 1px solid #7CC2E8; color: #1A6E99; font-size: 12px; font-weight: 600; white-space: nowrap">Opcional</span></span></span></span></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #EEF2F5"><span style="font-size: 13px; color: #5B6B76">Tratamento</span><span style="font-size: 14px; font-weight: 600; text-align: right"><span id="s-trat">Abonar horas</span></span></div>
+          <div data-imp="ok" style="display: flex; margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: #DFF5EA; border: 1px solid #7DCFA6; flex-direction: column; gap: 4px">
             <span style="font-size: 13px; font-weight: 600">Impacto no banco de horas</span>
-            <strong style="font-size: 26px; color: #17734A">00:00</strong>
-            <span style="font-size: 13px; color: #4A5A63">17:36 abonadas — o saldo não muda</span>
+            <strong data-imp-val style="font-size: 26px; color: #17734A">00:00</strong>
+            <span data-imp-sub style="font-size: 13px; color: #4A5A63">17:36 abonadas — o saldo não muda</span>
+          </div><div data-imp="warn" style="display: none; margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: #FFF1D6; border: 1px solid #E8C27A; flex-direction: column; gap: 4px">
+            <span style="font-size: 13px; font-weight: 600">Impacto no banco de horas</span>
+            <strong data-imp-val style="font-size: 26px; color: #8A5A0B">00:00</strong>
+            <span data-imp-sub style="font-size: 13px; color: #4A5A63">17:36 abonadas — o saldo não muda</span>
           </div>
         </section>
         </aside>
       </div>
       <div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px"><a href="/Web-PontoAjustes.html" style="display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 20px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; box-sizing: border-box; border: 1px solid #0F3849; color: #0F3849; background: #FFFFFF; border-color: #C9D6DE">Cancelar</a><a href="/Web-PontoAjustesLancado.html" style="display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 20px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; box-sizing: border-box; background: #0F3849; color: #FFFFFF">Lançar ocorrência</a></div>
+      <div id="oco-data" data-cat="atestados" hidden></div>
     </main>
   </div>
 
