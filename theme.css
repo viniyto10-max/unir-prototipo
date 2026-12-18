@@ -3,39 +3,40 @@
 [data-theme="dark"] body{background:#0C171D}
 [data-theme="dark"] a{color:#7CC2E8}
 [data-theme="dark"] a:hover{color:#A9D5EE}
-[data-theme="dark"] [style*="background: #F1F5F8"]{background:#0C171D !important}
-[data-theme="dark"] [style*="background: #FFFFFF"]{background:#13232B !important}
-[data-theme="dark"] [style*="background: #F7F9FB"]{background:#182D38 !important}
-[data-theme="dark"] [style*="background: #EEF2F5"]{background:#1C323E !important}
-[data-theme="dark"] [style*="background: #E3E8EC"]{background:#24404E !important}
-[data-theme="dark"] [style*="background: #DCE5EC"]{background:#2A4452 !important}
-[data-theme="dark"] [style*="background: #C9D6DE"]{background:#2E4856 !important}
-[data-theme="dark"] [style*="background: #8A99A3"]{background:#5E7480 !important}
-[data-theme="dark"] [style*="background: #E6F3FB"]{background:#12354A !important}
-[data-theme="dark"] [style*="background: #EEF7FC"]{background:#15344A !important}
-[data-theme="dark"] [style*="background: #F2F9FD"]{background:#14323F !important}
-[data-theme="dark"] [style*="background: #F5FAFD"]{background:#15303C !important}
-[data-theme="dark"] [style*="background: #DFF5EA"]{background:#123B2C !important}
-[data-theme="dark"] [style*="background: #FFF1D6"]{background:#3B2F12 !important}
-[data-theme="dark"] [style*="background: #FFF3D6"]{background:#3B2F12 !important}
-[data-theme="dark"] [style*="background: #FDE2E2"]{background:#3E1D20 !important}
-[data-theme="dark"] [style*="background: #FDEBE3"]{background:#3E2418 !important}
-[data-theme="dark"] [style*="background: #EFE7FB"]{background:#2B2448 !important}
+[data-theme="dark"] [style*="background: #F1F5F8"],[data-theme="dark"] [style*="background:#F1F5F8"]{background:#0C171D !important}
+[data-theme="dark"] [style*="background: #FFFFFF"],[data-theme="dark"] [style*="background:#FFFFFF"]{background:#13232B !important}
+[data-theme="dark"] [style*="background: #F7F9FB"],[data-theme="dark"] [style*="background:#F7F9FB"]{background:#182D38 !important}
+[data-theme="dark"] [style*="background: #EEF2F5"],[data-theme="dark"] [style*="background:#EEF2F5"]{background:#1C323E !important}
+[data-theme="dark"] [style*="background: #E3E8EC"],[data-theme="dark"] [style*="background:#E3E8EC"]{background:#24404E !important}
+[data-theme="dark"] [style*="background: #DCE5EC"],[data-theme="dark"] [style*="background:#DCE5EC"]{background:#2A4452 !important}
+[data-theme="dark"] [style*="background: #C9D6DE"],[data-theme="dark"] [style*="background:#C9D6DE"]{background:#2E4856 !important}
+[data-theme="dark"] [style*="background: #8A99A3"],[data-theme="dark"] [style*="background:#8A99A3"]{background:#5E7480 !important}
+[data-theme="dark"] [style*="background: #E6F3FB"],[data-theme="dark"] [style*="background:#E6F3FB"]{background:#12354A !important}
+[data-theme="dark"] [style*="background: #EEF7FC"],[data-theme="dark"] [style*="background:#EEF7FC"]{background:#15344A !important}
+[data-theme="dark"] [style*="background: #F2F9FD"],[data-theme="dark"] [style*="background:#F2F9FD"]{background:#14323F !important}
+[data-theme="dark"] [style*="background: #F5FAFD"],[data-theme="dark"] [style*="background:#F5FAFD"]{background:#15303C !important}
+[data-theme="dark"] [style*="background: #DFF5EA"],[data-theme="dark"] [style*="background:#DFF5EA"]{background:#123B2C !important}
+[data-theme="dark"] [style*="background: #FFF1D6"],[data-theme="dark"] [style*="background:#FFF1D6"]{background:#3B2F12 !important}
+[data-theme="dark"] [style*="background: #FFF3D6"],[data-theme="dark"] [style*="background:#FFF3D6"]{background:#3B2F12 !important}
+[data-theme="dark"] [style*="background: #FDE2E2"],[data-theme="dark"] [style*="background:#FDE2E2"]{background:#3E1D20 !important}
+[data-theme="dark"] [style*="background: #FDEBE3"],[data-theme="dark"] [style*="background:#FDEBE3"]{background:#3E2418 !important}
+[data-theme="dark"] [style*="background: #EFE7FB"],[data-theme="dark"] [style*="background:#EFE7FB"]{background:#2B2448 !important}
 [data-theme="dark"] :is(a,span,label,button)[style*="background: #0F3849"]{background:#1C7AAE !important}
-[data-theme="dark"] [style^="color: #0F3849"],[data-theme="dark"] [style*="; color: #0F3849"]{color:#E6EEF2 !important}
-[data-theme="dark"] [style^="color: #26343D"],[data-theme="dark"] [style*="; color: #26343D"]{color:#D3DEE4 !important}
-[data-theme="dark"] [style^="color: #4A5A63"],[data-theme="dark"] [style*="; color: #4A5A63"]{color:#A8B9C3 !important}
-[data-theme="dark"] [style^="color: #5B6B76"],[data-theme="dark"] [style*="; color: #5B6B76"]{color:#94A7B2 !important}
-[data-theme="dark"] [style^="color: #8A99A3"],[data-theme="dark"] [style*="; color: #8A99A3"]{color:#71889A !important}
-[data-theme="dark"] [style^="color: #1A6E99"],[data-theme="dark"] [style*="; color: #1A6E99"]{color:#7CC2E8 !important}
-[data-theme="dark"] [style^="color: #17734A"],[data-theme="dark"] [style*="; color: #17734A"]{color:#6FD3A4 !important}
-[data-theme="dark"] [style^="color: #5B3FA8"],[data-theme="dark"] [style*="; color: #5B3FA8"]{color:#BCA8F2 !important}
-[data-theme="dark"] [style^="color: #6B4700"],[data-theme="dark"] [style*="; color: #6B4700"]{color:#F2C46B !important}
-[data-theme="dark"] [style^="color: #8A5A00"],[data-theme="dark"] [style*="; color: #8A5A00"]{color:#F2C46B !important}
-[data-theme="dark"] [style^="color: #8A5A0B"],[data-theme="dark"] [style*="; color: #8A5A0B"]{color:#F2C46B !important}
-[data-theme="dark"] [style^="color: #7A1D1D"],[data-theme="dark"] [style*="; color: #7A1D1D"]{color:#F3A6A6 !important}
-[data-theme="dark"] [style^="color: #B42323"],[data-theme="dark"] [style*="; color: #B42323"]{color:#F19A9A !important}
-[data-theme="dark"] [style^="color: #B43C0C"],[data-theme="dark"] [style*="; color: #B43C0C"]{color:#F2A27A !important}
+[data-theme="dark"] [style^="color: #0F3849"],[data-theme="dark"] [style^="color:#0F3849"],[data-theme="dark"] [style*=";color: #0F3849"],[data-theme="dark"] [style*="; color: #0F3849"],[data-theme="dark"] [style*=";  color: #0F3849"],[data-theme="dark"] [style*=";   color: #0F3849"],[data-theme="dark"] [style*=";color:#0F3849"],[data-theme="dark"] [style*="; color:#0F3849"]{color:#E6EEF2 !important}
+[data-theme="dark"] [style^="color: #26343D"],[data-theme="dark"] [style^="color:#26343D"],[data-theme="dark"] [style*=";color: #26343D"],[data-theme="dark"] [style*="; color: #26343D"],[data-theme="dark"] [style*=";  color: #26343D"],[data-theme="dark"] [style*=";   color: #26343D"],[data-theme="dark"] [style*=";color:#26343D"],[data-theme="dark"] [style*="; color:#26343D"]{color:#D3DEE4 !important}
+[data-theme="dark"] [style^="color: #4A5A63"],[data-theme="dark"] [style^="color:#4A5A63"],[data-theme="dark"] [style*=";color: #4A5A63"],[data-theme="dark"] [style*="; color: #4A5A63"],[data-theme="dark"] [style*=";  color: #4A5A63"],[data-theme="dark"] [style*=";   color: #4A5A63"],[data-theme="dark"] [style*=";color:#4A5A63"],[data-theme="dark"] [style*="; color:#4A5A63"]{color:#A8B9C3 !important}
+[data-theme="dark"] [style^="color: #5B6B76"],[data-theme="dark"] [style^="color:#5B6B76"],[data-theme="dark"] [style*=";color: #5B6B76"],[data-theme="dark"] [style*="; color: #5B6B76"],[data-theme="dark"] [style*=";  color: #5B6B76"],[data-theme="dark"] [style*=";   color: #5B6B76"],[data-theme="dark"] [style*=";color:#5B6B76"],[data-theme="dark"] [style*="; color:#5B6B76"]{color:#94A7B2 !important}
+[data-theme="dark"] [style^="color: #8A99A3"],[data-theme="dark"] [style^="color:#8A99A3"],[data-theme="dark"] [style*=";color: #8A99A3"],[data-theme="dark"] [style*="; color: #8A99A3"],[data-theme="dark"] [style*=";  color: #8A99A3"],[data-theme="dark"] [style*=";   color: #8A99A3"],[data-theme="dark"] [style*=";color:#8A99A3"],[data-theme="dark"] [style*="; color:#8A99A3"]{color:#71889A !important}
+[data-theme="dark"] [style^="color: #66737C"],[data-theme="dark"] [style^="color:#66737C"],[data-theme="dark"] [style*=";color: #66737C"],[data-theme="dark"] [style*="; color: #66737C"],[data-theme="dark"] [style*=";  color: #66737C"],[data-theme="dark"] [style*=";   color: #66737C"],[data-theme="dark"] [style*=";color:#66737C"],[data-theme="dark"] [style*="; color:#66737C"]{color:#94A7B2 !important}
+[data-theme="dark"] [style^="color: #1A6E99"],[data-theme="dark"] [style^="color:#1A6E99"],[data-theme="dark"] [style*=";color: #1A6E99"],[data-theme="dark"] [style*="; color: #1A6E99"],[data-theme="dark"] [style*=";  color: #1A6E99"],[data-theme="dark"] [style*=";   color: #1A6E99"],[data-theme="dark"] [style*=";color:#1A6E99"],[data-theme="dark"] [style*="; color:#1A6E99"]{color:#7CC2E8 !important}
+[data-theme="dark"] [style^="color: #17734A"],[data-theme="dark"] [style^="color:#17734A"],[data-theme="dark"] [style*=";color: #17734A"],[data-theme="dark"] [style*="; color: #17734A"],[data-theme="dark"] [style*=";  color: #17734A"],[data-theme="dark"] [style*=";   color: #17734A"],[data-theme="dark"] [style*=";color:#17734A"],[data-theme="dark"] [style*="; color:#17734A"]{color:#6FD3A4 !important}
+[data-theme="dark"] [style^="color: #5B3FA8"],[data-theme="dark"] [style^="color:#5B3FA8"],[data-theme="dark"] [style*=";color: #5B3FA8"],[data-theme="dark"] [style*="; color: #5B3FA8"],[data-theme="dark"] [style*=";  color: #5B3FA8"],[data-theme="dark"] [style*=";   color: #5B3FA8"],[data-theme="dark"] [style*=";color:#5B3FA8"],[data-theme="dark"] [style*="; color:#5B3FA8"]{color:#BCA8F2 !important}
+[data-theme="dark"] [style^="color: #6B4700"],[data-theme="dark"] [style^="color:#6B4700"],[data-theme="dark"] [style*=";color: #6B4700"],[data-theme="dark"] [style*="; color: #6B4700"],[data-theme="dark"] [style*=";  color: #6B4700"],[data-theme="dark"] [style*=";   color: #6B4700"],[data-theme="dark"] [style*=";color:#6B4700"],[data-theme="dark"] [style*="; color:#6B4700"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #8A5A00"],[data-theme="dark"] [style^="color:#8A5A00"],[data-theme="dark"] [style*=";color: #8A5A00"],[data-theme="dark"] [style*="; color: #8A5A00"],[data-theme="dark"] [style*=";  color: #8A5A00"],[data-theme="dark"] [style*=";   color: #8A5A00"],[data-theme="dark"] [style*=";color:#8A5A00"],[data-theme="dark"] [style*="; color:#8A5A00"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #8A5A0B"],[data-theme="dark"] [style^="color:#8A5A0B"],[data-theme="dark"] [style*=";color: #8A5A0B"],[data-theme="dark"] [style*="; color: #8A5A0B"],[data-theme="dark"] [style*=";  color: #8A5A0B"],[data-theme="dark"] [style*=";   color: #8A5A0B"],[data-theme="dark"] [style*=";color:#8A5A0B"],[data-theme="dark"] [style*="; color:#8A5A0B"]{color:#F2C46B !important}
+[data-theme="dark"] [style^="color: #7A1D1D"],[data-theme="dark"] [style^="color:#7A1D1D"],[data-theme="dark"] [style*=";color: #7A1D1D"],[data-theme="dark"] [style*="; color: #7A1D1D"],[data-theme="dark"] [style*=";  color: #7A1D1D"],[data-theme="dark"] [style*=";   color: #7A1D1D"],[data-theme="dark"] [style*=";color:#7A1D1D"],[data-theme="dark"] [style*="; color:#7A1D1D"]{color:#F3A6A6 !important}
+[data-theme="dark"] [style^="color: #B42323"],[data-theme="dark"] [style^="color:#B42323"],[data-theme="dark"] [style*=";color: #B42323"],[data-theme="dark"] [style*="; color: #B42323"],[data-theme="dark"] [style*=";  color: #B42323"],[data-theme="dark"] [style*=";   color: #B42323"],[data-theme="dark"] [style*=";color:#B42323"],[data-theme="dark"] [style*="; color:#B42323"]{color:#F19A9A !important}
+[data-theme="dark"] [style^="color: #B43C0C"],[data-theme="dark"] [style^="color:#B43C0C"],[data-theme="dark"] [style*=";color: #B43C0C"],[data-theme="dark"] [style*="; color: #B43C0C"],[data-theme="dark"] [style*=";  color: #B43C0C"],[data-theme="dark"] [style*=";   color: #B43C0C"],[data-theme="dark"] [style*=";color:#B43C0C"],[data-theme="dark"] [style*="; color:#B43C0C"]{color:#F2A27A !important}
 [data-theme="dark"] [style*="border: 1px dashed #7CC2E8"]{border-color:#2C6A8A !important}
 [data-theme="dark"] [style*="border: 1px solid #0F3849"]{border-color:#7CC2E8 !important}
 [data-theme="dark"] [style*="border: 1px solid #7CC2E8"]{border-color:#2C6A8A !important}
