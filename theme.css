@@ -48,9 +48,13 @@
 [data-theme="dark"] [style*="border: 1px solid #F0A3A3"]{border-color:#7A3539 !important}
 [data-theme="dark"] [style*="border: 1px solid #F5C76B"]{border-color:#7A6224 !important}
 [data-theme="dark"] [style*="border: 2px solid #C9D6DE"]{border-color:#3A5664 !important}
+[data-theme="dark"] [style*="border: 4px solid #7DCFA6"]{border-color:#2A7A56 !important}
+[data-theme="dark"] [style*="border: 4px solid #B42323"]{border-color:#E06A6A !important}
 [data-theme="dark"] [style*="border: 6px solid #E6F3FB"]{border-color:#1F4A62 !important}
 [data-theme="dark"] [style*="border-bottom: 1px solid #DCE5EC"]{border-bottom-color:#27404D !important}
 [data-theme="dark"] [style*="border-bottom: 1px solid #EEF2F5"]{border-bottom-color:#1F3541 !important}
+[data-theme="dark"] [style*="border-bottom: 2px solid #0F3849"]{border-bottom-color:#7CC2E8 !important}
+[data-theme="dark"] [style*="border-top: 1px solid #0F3849"]{border-top-color:#7CC2E8 !important}
 [data-theme="dark"] [style*="border-top: 1px solid #DCE5EC"]{border-top-color:#27404D !important}
 [data-theme="dark"] [style*="border-top: 1px solid #EEF2F5"]{border-top-color:#1F3541 !important}
 [data-theme="dark"] [style*="border-color: #0F3849"]{border-color:#7CC2E8 !important}
